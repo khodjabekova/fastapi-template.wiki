@@ -2,8 +2,8 @@
 
 ## Install dependencies
 
-poetry install
+`poetry install`
 
 ## Install DB driver
 
-poetry add psycopg2-binary
+`poetry add psycopg2-binary`
